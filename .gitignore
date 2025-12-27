@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+
+# Logs / runtime files
+trade_logs.txt
+
+# Env variables (जर असतील तर)
+.env
